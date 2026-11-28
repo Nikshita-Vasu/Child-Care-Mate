@@ -98,7 +98,7 @@ If you own any content and wish it to be removed, feel free to raise an issue or
 ---
 
 ### 📬 Contact  
-✉️ dhanshreepatil51@gmail.com  
+✉️ nikshitavasu@gmail.com
 
 ---
 
