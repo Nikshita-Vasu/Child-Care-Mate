@@ -31,7 +31,7 @@ ChildCareMate is a full-stack web application designed to support parents and ca
 step 1.
 
 ```
-git clone https://github.com/Dhanshree37/ChildCareMate.git
+git clone https://github.com/Nikshita-Vasu/Child-Care-Mate.git
 cd ChildCareMate
 ```
 
